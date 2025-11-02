@@ -1,0 +1,20 @@
+{
+  "name": "Power Rangers Roleplaying Game Command Center",
+  "short_name": "Command Center",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#071018",
+  "theme_color": "#e02020",
+  "icons": [
+    {
+      "src": "assets/helmet-128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/helmet-256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}

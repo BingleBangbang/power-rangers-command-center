@@ -1,0 +1,116 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Power Rangers Roleplaying Game Command Center</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <div class="logo"><img src="assets/helmet-128.png" alt="" style="width:40px;height:40px;"/></div>
+    <div>
+      <div class="title">Power Rangers Roleplaying Game Command Center</div>
+      <div class="subtitle">Single-page character sheet — mobile optimized</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="col">
+        <label>Character Name</label><input id="name" type="text" placeholder="Name"/>
+      </div>
+      <div style="width:120px">
+        <label>Level</label><input id="level" type="number" min="1" max="20" value="1"/>
+      </div>
+      <div style="width:160px">
+        <label>Color</label>
+        <select id="color">
+          <option value="red">Red</option><option value="blue">Blue</option><option value="pink">Pink</option><option value="yellow">Yellow</option><option value="green">Green</option><option value="black">Black</option><option value="white">White</option>
+        </select>
+      </div>
+    </div>
+    <div style="margin-top:8px" class="row">
+      <div class="col"><label>Pronouns</label><input id="pronouns" type="text"/></div>
+      <div class="col"><label>Origin</label><input id="origin" type="text"/></div>
+      <div class="col"><label>Role</label><input id="role" type="text"/></div>
+    </div>
+    <div style="margin-top:8px"><label>Description</label><textarea id="description"></textarea></div>
+  </div>
+
+  <div class="card">
+    <div class="small">Attributes</div>
+    <div class="attributes" style="margin-top:8px">
+      <div class="attr"><label>Strength</label><h3 id="strength">10</h3><input id="strength" type="number" value="10" style="margin-top:6px"/></div>
+      <div class="attr"><label>Speed</label><h3 id="speed">10</h3><input id="speed" type="number" value="10" style="margin-top:6px"/></div>
+      <div class="attr"><label>Smarts</label><h3 id="smarts">10</h3><input id="smarts" type="number" value="10" style="margin-top:6px"/></div>
+      <div class="attr"><label>Social</label><h3 id="social">10</h3><input id="social" type="number" value="10" style="margin-top:6px"/></div>
+    </div>
+    <div style="margin-top:8px" class="row">
+      <div class="col"><label>Personal Power</label><input id="personalPower" type="text"/></div>
+      <div style="width:140px"><label>Movement</label><input id="movement" type="text"/></div>
+      <div style="width:140px"><label>HP</label><input id="hp" type="number" value="5"/></div>
+      <div style="width:140px"><label>Damage</label><input id="damage" type="number" value="0"/></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="small">Skills</div>
+    <div id="skillsGrid" class="skills-grid" style="margin-top:8px"></div>
+    <div class="small" style="margin-top:8px">Tap a dot to select the die level for that skill. D0, D2, D4, D6, D8, D10, D12.</div>
+  </div>
+
+  <div class="card">
+    <div class="small">Attacks</div>
+    <div id="attacksList" style="margin-top:8px"></div>
+    <div class="controls"><button id="addAttack" class="btn ghost">+ Add Attack</button><button id="saveBtn" class="btn ghost">Save</button><button id="exportJson" class="btn ghost">Export JSON</button><button id="importJson" class="btn ghost">Import JSON</button><button id="exportPdf" class="btn primary">Export PDF</button></div>
+  </div>
+
+  <div class="card">
+    <div class="small">Weapons</div>
+    <div id="weaponsList" style="margin-top:8px"></div>
+    <div class="controls"><button id="addWeapon" class="btn ghost">+ Add Weapon</button></div>
+  </div>
+
+  <div class="card">
+    <div class="small">Armor</div>
+    <div id="armorList" style="margin-top:8px"></div>
+    <div class="controls"><button id="addArmor" class="btn ghost">+ Add Armor</button></div>
+  </div>
+
+  <div class="card">
+    <div class="small">Zords</div>
+    <div id="zordList" style="margin-top:8px"></div>
+    <div class="controls"><button id="addZord" class="btn ghost">+ Add Zord</button></div>
+  </div>
+
+  <div class="card">
+    <div class="small">Megazord / Team</div>
+    <div id="megazordList" style="margin-top:8px"></div>
+    <div class="controls"><button id="addMegazord" class="btn ghost">+ Add Megazord</button></div>
+  </div>
+
+  <div class="card">
+    <div class="small">Powers / Perks / Notes</div>
+    <div style="margin-top:8px"><label>Powers</label><textarea id="powers"></textarea></div>
+    <div style="margin-top:8px"><label>Perks</label><textarea id="perks"></textarea></div>
+    <div style="margin-top:8px"><label>Inventory & Notes</label><textarea id="notes"></textarea></div>
+  </div>
+
+  <div class="card">
+    <div id="creditLine">Created by Bingle Bangbang<br><span class="small">Power Rangers and related trademarks © Hasbro / Renegade Game Studios</span></div>
+  </div>
+
+  <div class="footer">Power Rangers Roleplaying Game Command Center — Single-page sheet</div>
+
+</div>
+
+<script src="js/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</body>
+</html>
